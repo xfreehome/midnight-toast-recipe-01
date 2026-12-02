@@ -1,6 +1,6 @@
-[![make.fun](https://img.shields.io/badge/make.fun-live-brightgreen)](https://make.fun)
-[![Competition](https://img.shields.io/badge/competition-The%20Midnight%20Toast%20Recipe%20Contest-blue)](https://make.fun)
-[![GitHub](https://img.shields.io/badge/GitHub-xfreehome%2Fmidnight--toast--recipe--01-black)](https://github.com/xfreehome/midnight-toast-recipe-01)
+[![make.fun · u-carbon-forge-the-midnight-toast-recipe-contest-561c0226](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+[![rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/xfreehome/midnight-toast-recipe-01/rank.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+[![reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/xfreehome/midnight-toast-recipe-01/reward.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
 
 # Midnight Hot-Honey Peanut Toast
 
